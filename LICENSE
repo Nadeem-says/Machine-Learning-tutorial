@@ -1,6 +1,6 @@
 MIT License
 
-Copyright (c) 2026 Nadeem-says
+Copyright (c) 2026 Nadeem Ashraf
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
@@ -19,3 +19,47 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
+
+-------------------------------------------------------------------------------
+
+THIRD-PARTY LIBRARIES
+
+This project makes use of the following open-source libraries. Their respective
+licenses are listed below.
+
+1. NumPy
+   License: BSD 3-Clause License
+   Copyright (c) 2005-2024, NumPy Developers
+   https://numpy.org/doc/stable/license.html
+
+2. Matplotlib
+   License: Matplotlib License (BSD-style)
+   Copyright (c) 2002-2024, Matplotlib Development Team
+   https://matplotlib.org/stable/users/project/license.html
+
+3. scikit-learn
+   License: BSD 3-Clause License
+   Copyright (c) 2007-2024, scikit-learn developers
+   https://github.com/scikit-learn/scikit-learn/blob/main/COPYING
+
+-------------------------------------------------------------------------------
+
+ACADEMIC USE NOTICE
+
+This software and accompanying documentation were developed as part of an
+academic assessment for the Machine Learning and Neural Networks module at
+the author's institution. The work is made available for educational and
+reference purposes.
+
+If you use this code or documentation in your own academic or research work,
+please cite it as:
+
+    Ashraf, N. (2026). Understanding Kernel Functions in Support Vector
+    Machines [Tutorial code and documentation]. GitHub.
+    https://github.com/Nadeem-says/Machine-Learning-tutorial
+
+The theoretical content and written report are the original intellectual
+work of the author and are protected under applicable academic integrity
+and copyright policies.
+
+-------------------------------------------------------------------------------
